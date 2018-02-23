@@ -17,7 +17,7 @@ Aim is to create a simple ionic application using any of the ionic templates [ta
 ![](https://github.com/BhargaviSiddipeta/InClassProgramming_6/blob/master/Documentation/emailcode.PNG)
 
 
-4.  Now to view it in the browser, type the following in the npm command prompt.  
+4.  Now to view it in the browser, type ionic serve in the npm command prompt.  
 
 
 ![](https://github.com/BhargaviSiddipeta/InClassProgramming_6/blob/master/Documentation/2_.PNG)
