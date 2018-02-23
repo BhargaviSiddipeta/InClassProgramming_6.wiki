@@ -8,7 +8,7 @@ Aim is to create a simple ionic application using any of the ionic templates [ta
 2. Create a new application from npm cmd prompt  
 
 
-!{}(https://github.com/BhargaviSiddipeta/InClassProgramming_6/blob/master/Documentation/_1.PNG)
+![](https://github.com/BhargaviSiddipeta/InClassProgramming_6/blob/master/Documentation/_1.PNG)
 
 
 3.  Make changes to the code in order to display login and registeration fields.
